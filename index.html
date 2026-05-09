@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRESORA Gift • Подарочные боксы искусства</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8f4ee;
+      color: #3a2f2f;
+      line-height: 1.6;
+    }
+    header {
+      background: rgba(255,255,255,0.97);
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      border-bottom: 1px solid #e8d9c0;
+    }
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #8b6f47;
+    }
+    .hero {
+      height: 90vh;
+      min-height: 600px;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                  url('https://images.unsplash.com/photo-1578929951024-9c8d3c5b3c4e') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.35rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+    .btn {
+      background: #8b6f47;
+      color: white;
+      padding: 16px 45px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      display: inline-block;
+    }
+    .products {
+      max-width: 1200px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6rem;
+      margin-bottom: 3rem;
+      color: #8b6f47;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+    .card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 1.5rem;
+    }
+    .price {
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: #8b6f47;
+    }
+    footer {
+      background: #2c2424;
+      color: #d4c3a8;
+      text-align: center;
+      padding: 3rem 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">TRESORA</div>
+      <div>
+        <a href="#products" style="margin:0 15px; color:#3a2f2f; text-decoration:none;">Магазин</a>
+        <a href="#" style="margin:0 15px; color:#3a2f2f; text-decoration:none;">О нас</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>What if art could become a GIFT?</h1>
+      <p>Подарочные боксы, вдохновлённые шедеврами мирового искусства</p>
+      <a href="#products" class="btn">Посмотреть коллекцию</a>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <h2 class="section-title">Наши подарочные боксы</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://i.imgur.com/5zK8vL9.jpg" alt="Mother's Day">
+        <div class="card-body">
+          <h3>Luxury Mother's Day Gift Box</h3>
+          <p>Van Gogh Inspired</p>
+          <p class="price">$109.00 <span style="color:#4a8f4a;">• FREE shipping</span></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://i.imgur.com/placeholder-art.jpg" alt="Art Box">
+        <div class="card-body">
+          <h3>Art Inspired Gift Box</h3>
+          <p>Moms Day Limited Edition</p>
+          <p class="price">$119.00 <span style="color:#4a8f4a;">• FREE shipping</span></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://i.imgur.com/placeholder-reed.jpg" alt="Reed Diffuser">
+        <div class="card-body">
+          <h3>Mothers Day Gift Box</h3>
+          <p>Reed Diffuser & Art</p>
+          <p class="price">$125.00 <span style="color:#4a8f4a;">• FREE shipping</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>TRESORA Gift</strong> — Los Angeles, California</p>
+    <p>Handcrafted gift boxes inspired by timeless masterpieces</p>
+    <p style="margin-top:20px;">
+      <a href="https://etsy.com/shop/TRESORAgift" target="_blank" style="color:#d4c3a8; margin:0 10px;">🛍️ Etsy</a>
+      <a href="#" target="_blank" style="color:#d4c3a8; margin:0 10px;">📸 Instagram</a>
+    </p>
+    <p style="margin-top:30px; font-size:0.9rem;">© 2026 TRESORA Gift</p>
+  </footer>
+
+</body>
+</html>
